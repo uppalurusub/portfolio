@@ -1,0 +1,21 @@
+<!-- Placeholder thumbnail: multi-agent clinical document review. Replace with a screenshot. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#2a2460"/>
+      <stop offset="1" stop-color="#141a2e"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <g stroke="#7b61ff" stroke-width="2" opacity="0.7">
+    <path d="M320 180L180 90M320 180L460 90M320 180L170 270M320 180L470 270M320 180L320 60"/>
+  </g>
+  <rect x="285" y="140" width="70" height="86" rx="8" fill="#f5f7fa"/>
+  <g stroke="#a9b1c3" stroke-width="4" stroke-linecap="round">
+    <path d="M298 162H342M298 178H342M298 194H330M298 210H336"/>
+  </g>
+  <g fill="#1a2138" stroke="#2dd4bf" stroke-width="3">
+    <circle cx="180" cy="90" r="24"/><circle cx="460" cy="90" r="24"/><circle cx="170" cy="270" r="24"/><circle cx="470" cy="270" r="24"/><circle cx="320" cy="60" r="24"/>
+  </g>
+  <g fill="#2dd4bf"><circle cx="180" cy="90" r="7"/><circle cx="460" cy="90" r="7"/><circle cx="170" cy="270" r="7"/><circle cx="470" cy="270" r="7"/><circle cx="320" cy="60" r="7"/></g>
+</svg>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Subrahmanyam Uppaluru Portfolio</title>
+  <meta name="claude:search" content="A single-page developer portfolio for an AI Solutions Architect, with a hero, tech strip, about and services, project cards and a contact section. Dark charcoal-indigo design with violet and teal accents and a glowing portrait. Also called a personal website, resume site or landing page." />
+  <meta name="description" content="Subrahmanyam Uppaluru — AI Solutions Architect designing agentic and generative AI systems for healthcare and data-driven businesses." />
+
+  <!-- Font: Inter (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ 1. NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#home" class="nav__logo" aria-label="Subrahmanyam Uppaluru, back to top">
+        <span class="nav__mark" aria-hidden="true">SU</span>
+        <span class="nav__name">Subrahmanyam<span class="accent">.</span></span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="navMenu" aria-label="Primary">
+        <a href="#home" class="nav__link is-active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__inner container">
+        <div class="hero__text">
+          <p class="hero__greeting">Hello,</p>
+          <h1 class="hero__title">
+            <span class="hero__intro">I'm <span class="accent">Subrahmanyam Uppaluru</span></span>
+            <span class="hero__role">AI Solutions Architect</span>
+          </h1>
+          <span class="divider" aria-hidden="true"></span>
+          <p class="hero__lead">I design agentic and generative AI systems that turn messy, high-stakes data into decisions people can trust.</p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">Get in touch</a>
+            <!-- Replace href with your resume file, e.g. "assets/Subrahmanyam-Uppaluru-Resume.pdf" -->
+            <a href="#" class="btn btn--ghost" id="resumeBtn" target="_blank" rel="noopener">My Resume</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="portrait">
+            <span class="portrait__glow" aria-hidden="true"></span>
+            <!-- Profile photo -->
+            <img src="assets/profile.jpg" alt="Portrait of Subrahmanyam Uppaluru" class="portrait__img" width="420" height="500" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. TECH / TRUST STRIP ============ -->
+    <section class="strip" aria-label="Technologies I work with">
+      <ul class="strip__list container">
+        <li class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg>
+          <span>LangGraph</span>
+        </li>
+        <li class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>LLMs</span>
+        </li>
+        <li class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h6a3 3 0 0 1 3 3v3H9a3 3 0 0 0-3 3v1H5a2 2 0 0 1-2-2V9a5 5 0 0 1 5-5Z"/><path d="M16 20h-6a3 3 0 0 1-3-3v-3h8a3 3 0 0 0 3-3v-1h1a2 2 0 0 1 2 2v3a5 5 0 0 1-5 5Z"/></svg>
+          <span>Python</span>
+        </li>
+        <li class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>
+          <span>SQL</span>
+        </li>
+        <li class="strip__item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          <span>Analytics</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ 4. ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="about__inner container">
+        <!-- Left: services -->
+        <div class="services">
+          <article class="card service">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z"/></svg>
+            </span>
+            <div>
+              <h3 class="service__title">AI &amp; GenAI Consulting</h3>
+              <p class="service__text">Strategy, use-case selection and solution design for generative AI.</p>
+            </div>
+          </article>
+          <article class="card service">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="8.5" y="14" width="7" height="7" rx="2"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg>
+            </span>
+            <div>
+              <h3 class="service__title">Agentic AI Systems</h3>
+              <p class="service__text">Multi-agent LLM workflows with clear roles, checks and hand-offs.</p>
+            </div>
+          </article>
+          <article class="card service">
+            <span class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2.5"/><circle cx="14" cy="18" r="2.5"/></svg>
+            </span>
+            <div>
+              <h3 class="service__title">Data &amp; ML Pipelines</h3>
+              <p class="service__text">Validated, reproducible pipelines from raw data to model-ready insight.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Right: bio + stats -->
+        <div class="about__content">
+          <h2 class="section__title">About <span class="accent">me</span></h2>
+          <p class="about__bio">
+            I'm an AI Solutions Architect who designs agentic and generative AI systems for healthcare and data-driven businesses.
+            I architected a 5-agent LangGraph system for clinical document review, piloted with a clinical review team, and have built NLP and fraud-analytics pipelines on real-world healthcare data.
+            My focus is the bridge between a business problem and an AI design that is reliable, explainable and ready to scale.
+          </p>
+
+          <div class="about__stats-row">
+            <img src="assets/profile-thumb.jpg" alt="" class="about__avatar" width="88" height="88" aria-hidden="true" />
+            <dl class="stats">
+              <div class="stat"><dt class="stat__label">Completed projects</dt><dd class="stat__num">15+</dd></div>
+              <div class="stat"><dt class="stat__label">Client satisfaction</dt><dd class="stat__num">95%</dd></div>
+              <div class="stat"><dt class="stat__label">Years of experience</dt><dd class="stat__num">5+</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS ============ -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section__title">Projects</h2>
+        <p class="section__sub">Selected work in agentic AI, clinical NLP and healthcare analytics.</p>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="card project">
+            <!-- replace with a screenshot: assets/project-1.png -->
+            <img src="assets/project-1.svg" alt="Diagram of five connected AI agents reviewing a clinical document" class="project__img" width="640" height="360" loading="lazy" />
+            <div class="project__body">
+              <h3 class="project__title">Multi-Agent Clinical Document Review</h3>
+              <p class="project__desc">A 5-agent LangGraph system where specialised LLM agents extract, cross-check and summarise clinical documents. Piloted with a 3–4 person review team.</p>
+              <!-- Replace with the repo or case-study URL -->
+              <a href="https://github.com/uppalurusub" class="project__link" target="_blank" rel="noopener">View project <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project">
+            <img src="assets/project-2.svg" alt="Illustration of clinical text being tagged into structured entities" class="project__img" width="640" height="360" loading="lazy" />
+            <div class="project__body">
+              <h3 class="project__title">Clinical NLP Pipeline</h3>
+              <p class="project__desc">A phased clinical NLP build: dataset curation and a traditional NLP baseline first, then LLM-powered extraction measured against it.</p>
+              <a href="https://github.com/uppalurusub" class="project__link" target="_blank" rel="noopener">View project <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project">
+            <img src="assets/project-3.svg" alt="Chart of insurance claims with suspicious outliers highlighted" class="project__img" width="640" height="360" loading="lazy" />
+            <div class="project__body">
+              <h3 class="project__title">Healthcare Insurance Fraud Analysis</h3>
+              <p class="project__desc">A Python pipeline that validates insurance claims data and surfaces suspicious billing patterns for investigators.</p>
+              <a href="https://github.com/uppalurusub" class="project__link" target="_blank" rel="noopener">View project <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <div class="contact__inner container card">
+        <h2 class="section__title">Let's build something <span class="accent">intelligent</span></h2>
+        <p class="contact__lead">Have an AI idea, a messy data problem or a role in mind? I'd love to hear about it.</p>
+
+        <div class="contact__actions">
+          <a href="mailto:uppalurusub@gmail.com" class="btn btn--primary">Get in touch</a>
+          <button type="button" class="btn btn--ghost" id="copyEmail" data-email="uppalurusub@gmail.com">Copy email</button>
+        </div>
+        <p class="contact__email">uppalurusub@gmail.com <span class="contact__status" id="copyStatus" role="status" aria-live="polite"></span></p>
+
+        <ul class="socials" aria-label="Social links">
+          <li>
+            <a href="mailto:uppalurusub@gmail.com" class="social" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/su-eai-ds/" class="social" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/uppalurusub" class="social" aria-label="GitHub" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Subrahmanyam Uppaluru. All rights reserved.</p>
+      <a href="#home" class="footer__top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

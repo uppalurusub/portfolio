@@ -1,0 +1,18 @@
+<!-- Placeholder thumbnail: clinical NLP pipeline. Replace with a screenshot. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#141a2e"/>
+  <rect x="60" y="60" width="300" height="240" rx="14" fill="#1a2138" stroke="#2e3352" stroke-width="2"/>
+  <g stroke-linecap="round" stroke-width="10">
+    <path d="M90 100H190" stroke="#a9b1c3" opacity=".5"/><path d="M205 100H320" stroke="#7b61ff"/>
+    <path d="M90 135H150" stroke="#a9b1c3" opacity=".5"/><path d="M165 135H250" stroke="#2dd4bf"/><path d="M265 135H330" stroke="#a9b1c3" opacity=".5"/>
+    <path d="M90 170H230" stroke="#a9b1c3" opacity=".5"/><path d="M245 170H320" stroke="#7b61ff"/>
+    <path d="M90 205H140" stroke="#2dd4bf"/><path d="M155 205H300" stroke="#a9b1c3" opacity=".5"/>
+    <path d="M90 240H260" stroke="#a9b1c3" opacity=".5"/>
+  </g>
+  <path d="M380 180H420" stroke="#f5f7fa" stroke-width="3"/><path d="M412 172l10 8-10 8" fill="none" stroke="#f5f7fa" stroke-width="3"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600">
+    <rect x="440" y="96" width="150" height="40" rx="20" fill="rgba(123,97,255,.18)" stroke="#7b61ff"/><text x="515" y="121" text-anchor="middle" fill="#c9bfff">Condition</text>
+    <rect x="440" y="160" width="150" height="40" rx="20" fill="rgba(45,212,191,.15)" stroke="#2dd4bf"/><text x="515" y="185" text-anchor="middle" fill="#7ff0de">Medication</text>
+    <rect x="440" y="224" width="150" height="40" rx="20" fill="rgba(123,97,255,.18)" stroke="#7b61ff"/><text x="515" y="249" text-anchor="middle" fill="#c9bfff">Procedure</text>
+  </g>
+</svg>
